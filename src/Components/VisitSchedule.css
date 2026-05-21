@@ -1,0 +1,257 @@
+.visit-schedule {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.notifications {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 2000;
+}
+
+.notification {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section h2 {
+  font-size: 1.8em;
+  color: #333;
+  margin: 0;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 5px;
+}
+
+.refresh-button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  background-color: #6c757d;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.refresh-button:hover {
+  background-color: #5a6268;
+}
+
+.visit-card {
+  display: flex;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  padding: 15px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s;
+}
+
+.visit-card.pending {
+  background-color: #fff3cd;
+}
+
+.visit-card.confirmed {
+  background-color: #d4edda;
+}
+
+.visit-card.cancelled {
+  background-color: #f8d7da;
+}
+
+.property-thumb {
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 15px;
+}
+
+.visit-info {
+  flex: 1;
+}
+
+.visit-info h3 {
+  margin: 0 0 8px;
+  font-size: 1.4em;
+  color: #333;
+}
+
+.visit-info p {
+  margin: 4px 0;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.visit-info p strong {
+  color: #222;
+}
+
+.visit-info p.status-pending {
+  color: #856404;
+  font-weight: bold;
+}
+
+.visit-info p.status-confirmed {
+  color: #155724;
+  font-weight: bold;
+}
+
+.visit-info p.status-cancelled {
+  color: #721c24;
+  font-weight: bold;
+}
+
+.button-group {
+  margin-top: 10px;
+}
+
+.button-group button {
+  margin-right: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.button-group button:nth-child(1) {
+  background-color: #28a745; /* Confirm button */
+}
+
+.button-group button:nth-child(2) {
+  background-color: #dc3545; /* Cancel/Delete button */
+}
+
+.button-group button:nth-child(3) {
+  background-color: #007bff; /* View Details button */
+}
+
+.button-group button:hover {
+  opacity: 0.9;
+}
+
+.error {
+  color: #dc3545;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content h2 {
+  margin: 0 0 15px;
+  font-size: 1.6em;
+  color: #333;
+}
+
+.modal-content p {
+  margin: 6px 0;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.modal-content p strong {
+  color: #222;
+}
+
+.modal-content p.status-pending {
+  color: #856404;
+  font-weight: bold;
+}
+
+.modal-content p.status-confirmed {
+  color: #155724;
+  font-weight: bold;
+}
+
+.modal-content p.status-cancelled {
+  color: #721c24;
+  font-weight: bold;
+}
+
+.modal-images img {
+  max-width: 100%;
+  margin: 8px 0;
+  border-radius: 6px;
+}
+
+.modal-content button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background-color: #0056b3;
+}
+
+.property-type {
+  font-weight: bold;
+  color: #007bff;
+  text-transform: capitalize;
+  margin-right: 8px;
+}
+
+.highlight-notes {
+  background: #fff3cd;
+  color: #856404;
+  padding: 8px;
+  border-radius: 6px;
+  font-weight: bold;
+}

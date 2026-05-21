@@ -1,0 +1,105 @@
+/* Background container with image */
+.subscription-background {
+  position: relative;
+  min-height: 100vh;
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Overlay for dimming */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+  pointer-events: none; /* Prevents click blocking */
+}
+
+/* Main container content above overlay */
+.subscription-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  color: #111;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  text-align: center;
+  color: #222;
+}
+
+.subscription-card {
+  background-color: #f4f8ff;
+  border: 1px solid #cdd9ed;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  color: #000;
+}
+
+.subscription-card p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.subscription-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  color: #222;
+}
+
+.subscription-table th,
+.subscription-table td {
+  border: 1px solid #d3d3d3;
+  padding: 12px 10px;
+  text-align: left;
+}
+
+.subscription-table thead {
+  background-color: #e9efff;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 768px) {
+  .subscription-container {
+    padding: 20px 15px;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+
+  .subscription-card p {
+    font-size: 0.9rem;
+  }
+
+  .subscription-table {
+    font-size: 0.85rem;
+  }
+}

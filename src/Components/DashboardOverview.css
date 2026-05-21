@@ -1,0 +1,419 @@
+/* ================= GLOBAL RESET ================= */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ================= CONTAINER ================= */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ================= HEADING ================= */
+.dashboard-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #222;
+}
+
+/* ================= SUMMARY CARDS ================= */
+.summary-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 18px 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  flex: 1 1 200px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background-color: darkcyan;
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+/* ================= CHARTS ================= */
+.charts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.chart-container {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.chart-container:hover {
+  transform: translateY(-3px);
+}
+
+.chart-container h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* ================= QUICK ACTIONS ================= */
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.quick-actions button {
+  background-color: darkcyan;
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quick-actions button:hover {
+  background-color: rgba(0, 139, 139, 0.85);
+  transform: translateY(-2px);
+}
+
+/* ================= PLAN DETAILS / SUBSCRIPTION ================= */
+.renewal-stats {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.renewal-stats:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.renewal-stats h4 {
+  font-size: 20px;
+  color: #1a1a1a;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.renewal-details p {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.plan-name {
+  color: #006d77;
+  font-weight: 600;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.grace {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.expired {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Days Remaining */
+.days-badge {
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.days-badge.safe {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.days-badge.warning {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.days-badge.expired {
+  background: #fecaca;
+  color: #7f1d1d;
+}
+
+/* ================= HEADER ================= */
+.landing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #ddd;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Website Button */
+.website-btn {
+  background-color: darkcyan !important;
+  color: white !important;
+  font-weight: bold !important;
+  font-size: 16px !important;
+  padding: 10px 22px !important;
+  border-radius: 8px !important;
+  height: 48px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  animation: pulseBlink 1.5s infinite;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.website-btn:hover {
+  background-color: #008b8b !important;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 139, 139, 0.6);
+}
+
+/* Pulse animation for button */
+@keyframes pulseBlink {
+  0% {
+    opacity: 1;
+    box-shadow: 0 0 0px rgba(0, 139, 139, 0.8);
+  }
+  50% {
+    opacity: 0.7;
+    box-shadow: 0 0 15px rgba(0, 139, 139, 1);
+  }
+  100% {
+    opacity: 1;
+    box-shadow: 0 0 0px rgba(0, 139, 139, 0.8);
+  }
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 1024px) {
+  .charts {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 20px 10px;
+  }
+
+  .summary-cards,
+  .charts,
+  .quick-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card,
+  .chart-container,
+  .quick-actions button {
+    width: 100%;
+    max-width: 90%;
+  }
+
+  .dashboard-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .landing-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .quick-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-actions {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+
+  .chart-container {
+    padding: 12px;
+  }
+
+  .quick-actions button {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+
+  .dashboard-container h2 {
+    font-size: 1.4rem;
+  }
+  
+}
+
+
+.renewal-stats {
+  border-radius: 12px;
+  transition: all 0.3s ease-in-out;
+}
+
+.renewal-stats:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.renewal-details p {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.renewal-details strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.renewal-stats h4 {
+  font-weight: 600;
+  color: #222;
+}
+
+/* Renewal Stats Card */
+.renewal-stats {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease-in-out;
+}
+
+.renewal-stats:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.renewal-stats h4 {
+  font-weight: 600;
+  color: #1a1a1a;
+  font-size: 20px;
+}
+
+/* Badges for status */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.grace {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.expired {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Days remaining badge */
+.days-badge {
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.days-badge.safe {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.days-badge.warning {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.days-badge.expired {
+  background: #fecaca;
+  color: #7f1d1d;
+}
+
+.renewal-details p {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.plan-name {
+  color: #006d77;
+  font-weight: 600;
+}

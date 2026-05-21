@@ -1,0 +1,38 @@
+/* Make sure root html, body, and your root div fill full height */
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Flex container to push footer down */
+.page-wrapper {
+  min-height: 100vh;       /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* This makes main content area take up all available space */
+.content {
+  flex: 1;
+}
+
+/* Style your footer */
+footer {
+  background-color: darkcyan;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  80% { opacity: 0.3; }
+  100% { opacity: 0; display: none; }
+}
+
+.animate-fade {
+  animation: fadeOut 3s forwards;
+}
