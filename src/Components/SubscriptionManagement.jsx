@@ -26,7 +26,13 @@ const SubscriptionManagement = () => {
       const result = await res.json();
       if (res.ok && result?.success && Array.isArray(result.data)) {
         setAllPlans(result.data);
-        setProfilePlans(result.data.filter((p) => p?.type_s === "PROFILE"));
+        // Profile tab: type_s === "PROFILE" but exclude DEVELOPER & ADVISOR types
+        setProfilePlans(
+          result.data.filter(
+            (p) => p?.type_s === "PROFILE" && p?.type == "DEVELOPER" && p?.type !== "ADVISOR"
+          )
+        );
+        // Property tab: type === "DEVELOPER"
         setPropertyPlans(result.data.filter((p) => p?.type === "DEVELOPER"));
       }
     } catch (err) {
